@@ -1,0 +1,3 @@
+C:/nullware/build/CMakeFiles/nullware.dir
+C:/nullware/build/CMakeFiles/ALL_BUILD.dir
+C:/nullware/build/CMakeFiles/ZERO_CHECK.dir

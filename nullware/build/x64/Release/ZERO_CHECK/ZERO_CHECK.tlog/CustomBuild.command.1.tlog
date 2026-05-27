@@ -1,0 +1,10 @@
+^C:\NULLWARE\BUILD\CMAKEFILES\9D65083E5667D70396FD03903B1F1F0A\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/nullware -BC:/nullware/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/nullware/build/nullware.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
